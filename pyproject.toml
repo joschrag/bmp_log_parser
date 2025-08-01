@@ -1,0 +1,28 @@
+[project]
+name = "bmp-log-parser"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "jonas.schrage",email = "119843859+joschrag@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dash[testing] (>=3.2.0,<4.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "bmp_log_parser", from = "src"}]
+
+
+[tool.poetry.group.dev.dependencies]
+pylint = "^3.3.7"
+black = "^25.1.0"
+pytest = "^8.4.1"
+pytest-cov = "^6.2.1"
+mypy = "^1.17.1"
+flake8 = "^7.3.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
